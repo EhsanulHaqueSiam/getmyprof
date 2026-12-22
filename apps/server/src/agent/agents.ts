@@ -9,6 +9,7 @@ import { ACP_AGENTS, ACP_KINDS, type AcpKind, onPath, probe } from "./acp-connec
 
 export const CLAUDE_MODELS = [
   { id: "claude-opus-5-5", name: "Opus 5.5" },
+  { id: "claude-opus-5-6", name: "Opus 5.6" },
   { id: "claude-sonnet-5-5", name: "Sonnet 5.5" },
 ];
 const CLAUDE_EFFORTS = ["low", "medium", "high", "xhigh", "max"];
